@@ -10,8 +10,12 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+    tuple_=eval(input())
+    print('n' in tuple_)
+    print('8' in tuple_)
 
 ## Output
+<img width="425" height="148" alt="image" src="https://github.com/user-attachments/assets/949a392b-8ab0-4031-ab37-fe71367b31f6" />
 
 ## Result
+Successfully wrote a Python program that checks if the element 'n' and the element 8 exist within a given tuple.
